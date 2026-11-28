@@ -1,3 +1,5 @@
+![Banner](https://techwithzakir.github.io/reckon_real_estate/banner.svg)
+
 # Real Estate ERP on ERPNext: Bookings, Installments, BOQ and Project Profitability
 
 Property developers in Bangladesh juggle unit sales, long installment schedules, contractor bills and project budgets, often across separate spreadsheets. **Reckon Real Estate** is a real estate vertical built by Reckon Technologies Ltd. on Frappe/ERPNext to keep the whole property lifecycle in one ERP.
